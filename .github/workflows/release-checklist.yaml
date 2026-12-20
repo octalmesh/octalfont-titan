@@ -32,4 +32,4 @@ jobs:
   checklist:
     name: "Checklist"
     if: github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'release-candidate'
-    uses: octalmesh/octalfont/.github/workflows/reusable-release-checklist.yaml@dev
+    uses: octalmesh/octalfont/.github/workflows/reusable-release-checklist.yaml@v0.5.0

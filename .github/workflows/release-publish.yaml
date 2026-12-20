@@ -3,12 +3,18 @@
 # ============================================================================ #
 # Runs when a GitHub Release is published (the one deliberate, human click on  #
 # the draft). Rebuilds the fonts from the tag, packages them in the upstream   #
-# layout, attests the archive and attaches it to the Release. It also builds   #
-# the npm package (self-hostable WOFF2 + CSS); the repository variable         #
-# PUBLISH_NPM=true publishes it to npmjs.com.                                  #
+# layout, attests everything and attaches it to the Release: the zip, every    #
+# font as a plain file, the npm tarball, a Font Bakery report and checksums.   #
+# The npm package is also published to GitHub Packages (turn it off with the   #
+# repository variable PUBLISH_GITHUB_PACKAGES=false) and, with the variable    #
+# PUBLISH_NPM=true, to npmjs.com.                                              #
+#                                                                              #
+# Dry run: Actions -> "Releasing: Publish" -> Run workflow, with a tag or      #
+# branch and "dry_run" on. Everything is built and checked, nothing is         #
+# attached or published; the files stay as the "release-assets" artifact.      #
 #                                                                              #
 # The logic lives in 'octalmesh/octalfont', pinned to a tag: update the        #
-# "@v0.1.0" suffix together with the octalfont pin in requirements.txt.        #
+# "@vX.Y.Z" suffix together with the octalfont pin in requirements.txt.        #
 #                                                                              #
 # See: RELEASING.md - for more details on the release process.                 #
 # ============================================================================ #
@@ -19,13 +25,28 @@ on:
   release:
     types: ["published"]
 
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag or branch to build (e.g. v0.001, or dev for a rehearsal)"
+        type: string
+        required: true
+      dry_run:
+        description: "Build and check everything, but attach and publish nothing"
+        type: boolean
+        default: true
+
 permissions:
   contents: "write"
   id-token: "write"
   attestations: "write"
+  packages: "write"
 
 jobs:
   publish:
     name: "Publish"
-    uses: octalmesh/octalfont/.github/workflows/reusable-font-publish.yaml@dev
+    uses: octalmesh/octalfont/.github/workflows/reusable-font-publish.yaml@v0.5.0
+    with:
+      tag: ${{ inputs.tag || '' }}
+      dry-run: ${{ inputs.dry_run || false }}
     secrets: "inherit"
