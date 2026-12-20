@@ -1,5 +1,13 @@
 # octalfont-titan
 
+## 0.002
+
+npm package: `@octalmesh/octal-titan@0.1.1`
+
+### Minor Changes
+
+- c50e9b8: Pin `octalfont` to `v0.5.1` to fix tarball paths in `npm publish`.
+
 ## 0.001
 
 npm package: `@octalmesh/octal-titan@0.1.0`
