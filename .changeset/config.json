@@ -6,6 +6,7 @@
   "releaseBranch": "release",
   "tagPrefix": "v",
   "changelog": "CHANGELOG.md",
+  "npmPackage": "@octalmesh/octal-titan",
   "paths": [
     "sources/**"
   ]
