@@ -110,6 +110,7 @@
       <string>section</string>
       <string>dieresis</string>
       <string>copyright</string>
+      <string>ordfeminine</string>
       <string>guillemetleft</string>
       <string>registered</string>
       <string>macron</string>
@@ -118,6 +119,7 @@
       <string>paragraph</string>
       <string>periodcentered</string>
       <string>cedilla</string>
+      <string>ordmasculine</string>
       <string>guillemetright</string>
       <string>questiondown</string>
       <string>Agrave</string>
@@ -151,6 +153,7 @@
       <string>Udieresis</string>
       <string>Yacute</string>
       <string>Thorn</string>
+      <string>germandbls</string>
       <string>agrave</string>
       <string>aacute</string>
       <string>acircumflex</string>
@@ -167,6 +170,7 @@
       <string>iacute</string>
       <string>icircumflex</string>
       <string>idieresis</string>
+      <string>eth</string>
       <string>ntilde</string>
       <string>ograve</string>
       <string>oacute</string>
@@ -195,7 +199,9 @@
       <string>Ccaron</string>
       <string>ccaron</string>
       <string>Dcaron</string>
+      <string>dcaron</string>
       <string>Dcroat</string>
+      <string>dcroat</string>
       <string>Emacron</string>
       <string>emacron</string>
       <string>Edotaccent</string>
@@ -225,7 +231,9 @@
       <string>Lcommaaccent</string>
       <string>lcommaaccent</string>
       <string>Lcaron</string>
+      <string>lcaron</string>
       <string>Lslash</string>
+      <string>lslash</string>
       <string>Nacute</string>
       <string>nacute</string>
       <string>Ncommaaccent</string>
@@ -235,6 +243,7 @@
       <string>Ohungarumlaut</string>
       <string>ohungarumlaut</string>
       <string>OE</string>
+      <string>oe</string>
       <string>Racute</string>
       <string>racute</string>
       <string>Rcaron</string>
@@ -246,6 +255,7 @@
       <string>Scaron</string>
       <string>scaron</string>
       <string>Tcaron</string>
+      <string>tcaron</string>
       <string>Umacron</string>
       <string>umacron</string>
       <string>Uring</string>
@@ -397,6 +407,10 @@
       <string>zedescender-cy</string>
       <string>Kadescender-cy</string>
       <string>kadescender-cy</string>
+      <string>Kaverticalstroke-cy</string>
+      <string>kaverticalstroke-cy</string>
+      <string>Kabashkir-cy</string>
+      <string>kabashkir-cy</string>
       <string>Endescender-cy</string>
       <string>endescender-cy</string>
       <string>EnGe-cy</string>
@@ -411,6 +425,8 @@
       <string>hadescender-cy</string>
       <string>Chedescender-cy</string>
       <string>chedescender-cy</string>
+      <string>Cheverticalstroke-cy</string>
+      <string>cheverticalstroke-cy</string>
       <string>Shha-cy</string>
       <string>shha-cy</string>
       <string>Palochka-cy</string>
@@ -449,6 +465,7 @@
       <string>wacute</string>
       <string>Wdieresis</string>
       <string>wdieresis</string>
+      <string>Germandbls</string>
       <string>Ygrave</string>
       <string>ygrave</string>
       <string>endash</string>
@@ -527,6 +544,8 @@
       <string>base</string>
       <key>Chedieresis-cy</key>
       <string>base</string>
+      <key>Cheverticalstroke-cy</key>
+      <string>base</string>
       <key>D</key>
       <string>base</string>
       <key>Dcaron</key>
@@ -597,6 +616,8 @@
       <string>base</string>
       <key>Gemiddlehook-cy</key>
       <string>base</string>
+      <key>Germandbls</key>
+      <string>base</string>
       <key>Gestroke-cy</key>
       <string>base</string>
       <key>Geupturn-cy</key>
@@ -653,7 +674,11 @@
       <string>base</string>
       <key>Ka-cy</key>
       <string>base</string>
+      <key>Kabashkir-cy</key>
+      <string>base</string>
       <key>Kadescender-cy</key>
+      <string>base</string>
+      <key>Kaverticalstroke-cy</key>
       <string>base</string>
       <key>Kcommaaccent</key>
       <string>base</string>
@@ -937,6 +962,8 @@
       <string>base</string>
       <key>chedieresis-cy</key>
       <string>base</string>
+      <key>cheverticalstroke-cy</key>
+      <string>base</string>
       <key>circumflex</key>
       <string>base</string>
       <key>circumflexcomb</key>
@@ -950,6 +977,10 @@
       <key>copyright</key>
       <string>base</string>
       <key>d</key>
+      <string>base</string>
+      <key>dcaron</key>
+      <string>base</string>
+      <key>dcroat</key>
       <string>base</string>
       <key>de-cy</key>
       <string>base</string>
@@ -1023,6 +1054,8 @@
       <string>base</string>
       <key>esdescender-cy</key>
       <string>base</string>
+      <key>eth</key>
+      <string>base</string>
       <key>euro</key>
       <string>base</string>
       <key>exclam</key>
@@ -1046,6 +1079,8 @@
       <key>ge-cy</key>
       <string>base</string>
       <key>gemiddlehook-cy</key>
+      <string>base</string>
+      <key>germandbls</key>
       <string>base</string>
       <key>gestroke-cy</key>
       <string>base</string>
@@ -1127,7 +1162,11 @@
       <string>base</string>
       <key>ka-cy</key>
       <string>base</string>
+      <key>kabashkir-cy</key>
+      <string>base</string>
       <key>kadescender-cy</key>
+      <string>base</string>
+      <key>kaverticalstroke-cy</key>
       <string>base</string>
       <key>kcommaaccent</key>
       <string>base</string>
@@ -1136,6 +1175,8 @@
       <key>l</key>
       <string>base</string>
       <key>lacute</key>
+      <string>base</string>
+      <key>lcaron</key>
       <string>base</string>
       <key>lcommaaccent</key>
       <string>base</string>
@@ -1148,6 +1189,8 @@
       <key>logo.commodore</key>
       <string>base</string>
       <key>logo.seagull</key>
+      <string>base</string>
+      <key>lslash</key>
       <string>base</string>
       <key>m</key>
       <string>base</string>
@@ -1193,6 +1236,8 @@
       <string>base</string>
       <key>odieresis-cy</key>
       <string>base</string>
+      <key>oe</key>
+      <string>base</string>
       <key>ogonek</key>
       <string>base</string>
       <key>ogonekcomb</key>
@@ -1202,6 +1247,10 @@
       <key>ohungarumlaut</key>
       <string>base</string>
       <key>one</key>
+      <string>base</string>
+      <key>ordfeminine</key>
+      <string>base</string>
+      <key>ordmasculine</key>
       <string>base</string>
       <key>oslash</key>
       <string>base</string>
@@ -1300,6 +1349,8 @@
       <key>sterling</key>
       <string>base</string>
       <key>t</key>
+      <string>base</string>
+      <key>tcaron</key>
       <string>base</string>
       <key>tcommaaccent</key>
       <string>base</string>
@@ -1430,6 +1481,8 @@
       <string>uni04B6</string>
       <key>Chedieresis-cy</key>
       <string>uni04F4</string>
+      <key>Cheverticalstroke-cy</key>
+      <string>uni04B8</string>
       <key>De-cy</key>
       <string>uni0414</string>
       <key>Dje-cy</key>
@@ -1466,6 +1519,8 @@
       <string>uni0413</string>
       <key>Gemiddlehook-cy</key>
       <string>uni0494</string>
+      <key>Germandbls</key>
+      <string>uni1E9E</string>
       <key>Gestroke-cy</key>
       <string>uni0492</string>
       <key>Geupturn-cy</key>
@@ -1498,8 +1553,12 @@
       <string>uni0408</string>
       <key>Ka-cy</key>
       <string>uni041A</string>
+      <key>Kabashkir-cy</key>
+      <string>uni04A0</string>
       <key>Kadescender-cy</key>
       <string>uni049A</string>
+      <key>Kaverticalstroke-cy</key>
+      <string>uni049C</string>
       <key>Kcommaaccent</key>
       <string>uni0136</string>
       <key>Kje-cy</key>
@@ -1602,6 +1661,8 @@
       <string>uni04B7</string>
       <key>chedieresis-cy</key>
       <string>uni04F5</string>
+      <key>cheverticalstroke-cy</key>
+      <string>uni04B9</string>
       <key>circumflexcomb</key>
       <string>uni0302</string>
       <key>commaaccentcomb</key>
@@ -1692,8 +1753,12 @@
       <string>uni0458</string>
       <key>ka-cy</key>
       <string>uni043A</string>
+      <key>kabashkir-cy</key>
+      <string>uni04A1</string>
       <key>kadescender-cy</key>
       <string>uni049B</string>
+      <key>kaverticalstroke-cy</key>
+      <string>uni049D</string>
       <key>kcommaaccent</key>
       <string>uni0137</string>
       <key>kje-cy</key>
