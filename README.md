@@ -124,10 +124,13 @@
 </div>
 
 Download `OctalTitan-vX.YYY.zip` from the
-[latest release](https://github.com/octalmesh/octalfont-titan/releases/latest).
+[latest release](https://github.com/octalmesh/octalfont-titan/releases).
 It contains the built fonts (`fonts/ttf`), `OFL.txt`, `AUTHORS.txt` and this
 README, and carries a build-provenance attestation:
 `gh attestation verify OctalTitan-vX.YYY.zip --repo octalmesh/octalfont-titan`.
+Each font is also attached as a plain file (`OctalTitan-Regular.ttf`, `.otf`,
+`.woff2`), together with `SHA256SUMS.txt` and the Font Bakery report of the
+build.
 
 <div align="center">
   <h2>Use in Your Project</h2>
@@ -140,6 +143,12 @@ itself and sends nothing to a third-party font server:
 ```sh
 npm install @octalmesh/octal-titan
 ```
+
+The package is versioned separately from the font (the font is `MAJOR.MINOR`,
+the package uses SemVer); its `metadata.json` names the font version it ships.
+The same package is published on
+[GitHub Packages](https://github.com/orgs/octalmesh/packages), which needs a
+token with the `read:packages` scope even to install.
 
 ```js
 import "@octalmesh/octal-titan"; // @font-face rules for every subset
