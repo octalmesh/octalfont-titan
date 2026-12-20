@@ -2,5 +2,11 @@
 <glyph name="periodcentered.loclCAT.case" format="2">
   <advance width="850"/>
   <outline>
+    <contour>
+      <point x="355.0" y="420.0" type="line"/>
+      <point x="355.0" y="280.0" type="line"/>
+      <point x="495.0" y="280.0" type="line"/>
+      <point x="495.0" y="420.0" type="line"/>
+    </contour>
   </outline>
 </glyph>
