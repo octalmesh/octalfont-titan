@@ -1,5 +1,5 @@
 ---
-"octalfont-titan": major
+"octalfont-titan": minor
 ---
 
 First public release of Octal Titan: a monospaced geometric typeface covering
