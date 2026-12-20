@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <path d="M0,200V0h400v704.615s95.385,95.385,95.385,95.385h504.615v200H412.914s-212.914-212.914-212.914-212.914c0-96.169,0-490.667,0-587.086H0Z"/>
+  <rect x="587.868" y="112.132" width="400" height="200" transform="translate(1494.975 -194.975) rotate(135)"/>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "octalfont-titan",
+  "scheme": "font",
+  "versionFile": "sources/font.yaml",
+  "baseBranch": "dev",
+  "releaseBranch": "release",
+  "tagPrefix": "v",
+  "changelog": "CHANGELOG.md",
+  "npmPackage": "@octalmesh/octal-titan",
+  "paths": [
+    "sources/**"
+  ]
+}
