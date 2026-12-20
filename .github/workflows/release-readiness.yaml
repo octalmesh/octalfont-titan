@@ -28,6 +28,6 @@ permissions:
 jobs:
   readiness:
     name: "Readiness"
-    uses: octalmesh/octalfont/.github/workflows/reusable-release-readiness.yaml@v0.5.0
+    uses: octalmesh/octalfont/.github/workflows/reusable-release-readiness.yaml@v0.5.1
     with:
       kind: "font"
