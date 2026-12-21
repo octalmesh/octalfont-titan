@@ -12,8 +12,7 @@ manufacturer_url: https://octalmesh.com
 description: Monospaced geometric display typeface built from straight strokes and sharp corners.
 
 # The npm package (@octalmesh/octal-titan) has its own SemVer version:
-# changesets bump it separately from the font's MAJOR.MINOR
-# (`octalfont release add --npm-bump patch`)
+# releases bump it from the commit types, separately from MAJOR.MINOR
 npm:
   version: 0.1.1
 
