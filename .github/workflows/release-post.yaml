@@ -29,7 +29,7 @@ permissions:
 jobs:
   post-release:
     name: "Post-Release"
-    uses: octalmesh/octalfont/.github/workflows/reusable-release-post.yaml@v0.6.0
+    uses: octalmesh/octalfont/.github/workflows/reusable-release-post.yaml@v0.7.0
     with:
       kind: "font"
       title: "Octal Titan"
