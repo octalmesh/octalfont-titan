@@ -114,10 +114,8 @@ Pull request’и, що стосуються документації, пере�
   виконується
 - `sources/` перегенеровано й закомічено (`uv run octalfont sources`); CI падає,
   якщо згенеровані файли застарілі
-- Додано **changeset**: виконайте `uv run octalfont release add` (або
-  `uv run octalfont release add --empty` для змін лише в документації та CI).
-  Не редагуйте `version` у `sources/font.yaml` чи `CHANGELOG.md` вручну, див.
-  [RELEASING.md](https://github.com/octalmesh/octalfont/blob/release/docs/RELEASING.md)
+- Коміти відповідають [Conventional Commits](https://www.conventionalcommits.org):
+  з них формуються версія та нотатки релізу.
 - Назва pull request’а має формат `type(scope): summary`, наприклад
   `docs(usage): explain the Cyrillic subset` (типи: `feat`, `fix`, `docs`,
   `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`)

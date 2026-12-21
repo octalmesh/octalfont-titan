@@ -22,5 +22,5 @@ jobs:
   automerge:
     name: "Auto-merge"
     if: github.actor == 'dependabot[bot]'
-    uses: octalmesh/octalfont/.github/workflows/reusable-dependabot-automerge.yaml@v0.5.1
+    uses: octalmesh/octalfont/.github/workflows/reusable-dependabot-automerge.yaml@v0.7.0
     secrets: "inherit"

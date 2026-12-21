@@ -2,7 +2,7 @@
 #                              Release PR Workflow                             #
 # ============================================================================ #
 # Keeps a single DRAFT "release: Octal Titan vX.YYY" PR up to date against     #
-# release whenever changesets land on dev: new font version, CHANGELOG.md,     #
+# release whenever dev has something to release: new version, CHANGELOG.md,    #
 # regenerated sources.                                                         #
 #                                                                              #
 # Auth: the octal-automation GitHub App (BOT_CLIENT_ID, BOT_PRIVATE_KEY).      #
@@ -29,7 +29,7 @@ permissions:
 jobs:
   release-pr:
     name: "Release PR"
-    uses: octalmesh/octalfont/.github/workflows/reusable-release-pr.yaml@v0.5.1
+    uses: octalmesh/octalfont/.github/workflows/reusable-release-pr.yaml@v0.7.0
     with:
       kind: "font"
       title: "Octal Titan"

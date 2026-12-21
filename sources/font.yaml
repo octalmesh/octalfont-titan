@@ -1,7 +1,7 @@
 # Single source of truth for Octal Titan. Everything else in sources/ is generated:
 #   octalfont sources   ->  ufo/, OctalTitan.designspace, config.yaml
 family: Octal Titan
-version: "0.002"
+version: "0.003"
 copyright_year: 2025
 repository: https://github.com/octalmesh/octalfont-titan
 vendor_id: OCTM
@@ -12,10 +12,9 @@ manufacturer_url: https://octalmesh.com
 description: Monospaced geometric display typeface built from straight strokes and sharp corners.
 
 # The npm package (@octalmesh/octal-titan) has its own SemVer version:
-# changesets bump it separately from the font's MAJOR.MINOR
-# (`octalfont release add --npm-bump patch`)
+# releases bump it from the commit types, separately from MAJOR.MINOR
 npm:
-  version: 0.1.1
+  version: 0.1.2
 
 masters:
   - style: Regular

@@ -34,12 +34,12 @@ is linked from here instead of being copied.
 
 ## Community
 
-| Page                                  | Description                                           |
-|---------------------------------------|-------------------------------------------------------|
-| [Code of Conduct](CODE_OF_CONDUCT.md) | How we treat each other                               |
-| [Contributing](CONTRIBUTING.md)       | What is accepted, branches, pull requests, changesets |
-| [Security](SECURITY.md)               | How to report a vulnerability                         |
-| [Support](SUPPORT.md)                 | Where to ask and what to expect                       |
+| Page                                  | Description                                        |
+|---------------------------------------|----------------------------------------------------|
+| [Code of Conduct](CODE_OF_CONDUCT.md) | How we treat each other                            |
+| [Contributing](CONTRIBUTING.md)       | What is accepted, branches, pull requests, commits |
+| [Security](SECURITY.md)               | How to report a vulnerability                      |
+| [Support](SUPPORT.md)                 | Where to ask and what to expect                    |
 
 Ukrainian versions of these files and of the Accessibility page are in [`uk/`](uk/).
 

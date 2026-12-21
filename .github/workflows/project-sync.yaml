@@ -35,5 +35,5 @@ permissions:
 jobs:
   project-sync:
     name: "Project Sync"
-    uses: octalmesh/octalfont/.github/workflows/reusable-project-sync.yaml@v0.5.1
+    uses: octalmesh/octalfont/.github/workflows/reusable-project-sync.yaml@v0.7.0
     secrets: "inherit"

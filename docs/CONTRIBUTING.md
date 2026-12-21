@@ -111,10 +111,8 @@ Please ensure that:
 - `uv run octalfont check` has no `FAIL` and `uv run octalfont build` succeeds
 - `sources/` is regenerated and committed (`uv run octalfont sources`); CI fails
   when the generated files are stale
-- A **changeset** is included: run `uv run octalfont release add` (or
-  `uv run octalfont release add --empty` for docs and CI-only changes). Do not
-  edit `version` in `sources/font.yaml` or `CHANGELOG.md` by hand, see
-  [RELEASING.md](https://github.com/octalmesh/octalfont/blob/release/docs/RELEASING.md)
+- Commits follow [Conventional Commits](https://www.conventionalcommits.org):
+  the version and the release notes are made of them.
 - The pull request title follows `type(scope): summary`, for example
   `docs(usage): explain the Cyrillic subset` (types: `feat`, `fix`, `docs`,
   `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`)

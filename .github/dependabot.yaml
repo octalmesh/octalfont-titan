@@ -1,10 +1,19 @@
 # ============================================================================ #
 #                        Dependabot Configuration File                         #
 # ============================================================================ #
-# Keeps GitHub Actions and the reusable workflow references from               #
-# 'octalmesh/octalfont' up to date by opening pull requests on a weekly        #
-# schedule. The octalfont pin in requirements.txt is bumped by hand together   #
-# with the workflow reference.                                                 #
+# This file defines the Dependabot configuration for this font repository. It  #
+# keeps third-party GitHub Actions up to date by opening pull requests on a    #
+# monthly schedule.                                                            #
+#                                                                              #
+# The update strategy is to bundle all eligible actions into a single pull     #
+# request:                                                                     #
+#  - actions: all third-party GitHub Actions in one PR.                        #
+#                                                                              #
+# 'octalmesh/octalfont*' is excluded: releases in octalfont run a workflow     #
+# that bumps requirements.txt and reusable workflow refs together.             #
+#                                                                              #
+# Security updates ignore the schedule and the cooldown: they open as soon as  #
+# an advisory appears.                                                         #
 #                                                                              #
 # See: https://dependabot.com                                                  #
 # ============================================================================ #
@@ -12,16 +21,22 @@
 version: 2
 
 updates:
+  # Third-party GitHub Actions
   - package-ecosystem: "github-actions"
     directory: "/"
     target-branch: "dev"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 2
 
-    # Runs every Monday at 6:00 AM UTC
+    # Runs every first day of the month at 6:00 AM UTC
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "monthly"
       time: "06:00"
+
+    cooldown:
+      default-days: 7
+
+    ignore:
+      - dependency-name: "octalmesh/octalfont*"
 
     labels:
       - "Dependencies"
@@ -29,3 +44,7 @@ updates:
     commit-message:
       prefix: "chore"
       include: "scope"
+
+    groups:
+      actions:
+        patterns: ["*"]
