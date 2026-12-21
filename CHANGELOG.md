@@ -1,5 +1,22 @@
 # octalfont-titan
 
+## 0.003
+
+npm package: `@octalmesh/octal-titan@0.1.2`
+
+### Documentation
+
+- describe the new release flow (e9edcb8)
+
+### Maintenance
+
+- **dependabot:** switch to monthly grouped updates with cooldown (5bc57f2)
+- release from conventional commits with octalfont v0.6.0 (404e689)
+
+### Dependencies
+
+- bump octalfont to v0.7.0 (9e60ef5)
+
 ## 0.002
 
 npm package: `@octalmesh/octal-titan@0.1.1`
