@@ -29,7 +29,7 @@ permissions:
 jobs:
   release-pr:
     name: "Release PR"
-    uses: octalmesh/octalfont/.github/workflows/reusable-release-pr.yaml@v0.8.0
+    uses: octalmesh/octalfont/.github/workflows/reusable-release-pr.yaml@v0.8.1
     with:
       kind: "font"
       title: "Octal Titan"
