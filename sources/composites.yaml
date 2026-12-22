@@ -1,6 +1,6 @@
 # Composite glyph recipe. Precomposed letters are derived automatically from
 # Unicode decompositions; tune placement here. All values in font units.
-gap: 40          # base -> first mark
+gap: 0           # base -> first mark
 stack_gap: 20    # mark -> next stacked mark
 
 # Per-mark defaults (by glyph name). `side` is auto-detected from Unicode.

@@ -88,6 +88,62 @@ assets:
     antialias: false
     exclude: [.notdef, "*comb*", "*.loclCAT*"]
 
+  specimen:                  # sheets for the README and the article
+    format: specimen
+    out: article
+    align: left
+    padding: [ 0, 0.04 ]
+    line_height: 0.62
+    theme:
+      light: "#000"
+      dark: "#fff"
+    sheets:
+      name:
+        lines:
+          - "OCTALFONT"
+          - "TITAN"
+        align: center
+        padding: 0
+      latin:
+        - "ABCDEFGHIJKLM"
+        - "NOPQRSTUVWXYZ"
+        - "abcdefghijklm"
+        - "nopqrstuvwxyz"
+      latin-extended:
+        lines:
+          - "ÀÁÂÃĀĂÄÅĄÆĆĊČÇĎÐĐÈÉÊĒĖ"
+          - "ËĚĘĞĠĢĦÌÍÎĪİÏĮĶĹĽĻŁŃÑŇ"
+          - "ŅÒÓÔÕÖŐØŒŔŘŚŠȘŞẞŤȚÙÚÛŪ"
+          - "ÜŮŰŲẀẂŴẄỲÝŶŸŹŻŽÞ"
+          - "àáâãāăäåąæćċčçďðđèéêēė"
+          - "ëěęğġģħìíîīİïįķĺľļłńñň"
+          - "ņòóôõöőøœŕřśšșşßťțùúûū"
+          - "üůűųẁẃŵẅỳýŷÿźżžþ"
+        line_height: 1.0
+      cyrillic-ukrainian:
+        - "АБВГҐДЕЄЖЗИ"
+        - "ІЇЙКЛМНОПРС"
+        - "ТУФХЦЧШЩЬЮЯ"
+        - "абвгґдеєжзи"
+        - "іїйклмнопрс"
+        - "туфхцчшщьюя"
+      cyrillic-extended:
+        lines:
+          - "ӐҒҔҤЂЃӔӖЁҖӜҘӞЅӢӤӀЈҚ"
+          - "ҜҠЉҢЊӦҪЋЌҮҰӮӰӲЎҲҺҶҸ"
+          - "ӴЏЪЫЭӘӨ"
+          - "ӑғҕҥђѓӕӗёҗӝҙӟѕӣӥӏјқ"
+          - "ҝҡљңњӧҫћќүұӯӱӳўҳһҷҹ"
+          - "ӵџъыэәө"
+        line_height: 0.85
+      figures-symbols:
+        - "0123456789"
+        - "!\"#$%&'()*+,-./:"
+        - ";<=>?@[\\]^_`{|}~"
+        - "¡¢£¥§¨©«®¯°´¶·¸»"
+        - "¿×÷˘˙˚˛˜˝–—‘’‚“”"
+        - "„•…‹›€№™−"
+
 # Extra gftools-builder options, merged over the generated defaults.
 build:
   buildTTF: true
