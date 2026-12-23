@@ -15,14 +15,14 @@
     </contour>
     <contour>
       <point x="635.0" y="263.003" type="line"/>
-      <point x="511.982" y="139.985" type="line"/>
+      <point x="511.982" y="140.0" type="line"/>
       <point x="215.0" y="140.0" type="line"/>
       <point x="215.0" y="280.0" type="line"/>
       <point x="355.0" y="280.0" type="line"/>
       <point x="355.0" y="420.0" type="line"/>
       <point x="215.0" y="420.0" type="line"/>
       <point x="215.0" y="560.0" type="line"/>
-      <point x="511.982" y="559.985" type="line"/>
+      <point x="511.982" y="560.0" type="line"/>
       <point x="635.0" y="436.967" type="line"/>
     </contour>
   </outline>
