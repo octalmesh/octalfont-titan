@@ -9,14 +9,12 @@
       <point x="775.0" y="560.0" type="line"/>
       <point x="775.0" y="700.0" type="line"/>
       <point x="75.0" y="700.0" type="line"/>
-      <point x="75.0" y="700.0"/>
-      <point x="75.0" y="0.0"/>
-      <point x="75.0" y="0.0" type="curve"/>
+      <point x="75.0" y="0.0" type="line"/>
       <point x="215.0" y="0.0" type="line"/>
       <point x="215.0" y="210.0" type="line"/>
       <point x="568.23" y="210.0" type="line"/>
-      <point x="635.0" y="139.999" type="line"/>
-      <point x="635.0" y="70.001" type="line"/>
+      <point x="635.0" y="140.0" type="line"/>
+      <point x="635.0" y="70.0" type="line"/>
       <point x="568.23" y="0.0" type="line"/>
       <point x="299.0" y="0.0" type="line"/>
       <point x="299.0" y="-140.0" type="line"/>
