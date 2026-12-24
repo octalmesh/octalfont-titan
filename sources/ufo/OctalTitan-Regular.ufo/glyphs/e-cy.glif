@@ -17,11 +17,9 @@
       <point x="775.0" y="140.0" type="line"/>
       <point x="281.769" y="140.0" type="line"/>
       <point x="215.0" y="210.0" type="line"/>
-      <point x="215.0" y="210.0" type="line"/>
       <point x="635.0" y="210.0" type="line"/>
       <point x="635.0" y="350.0" type="line"/>
       <point x="215.0" y="350.0" type="line"/>
-      <point x="215.0" y="350.015" type="line"/>
     </contour>
   </outline>
 </glyph>
