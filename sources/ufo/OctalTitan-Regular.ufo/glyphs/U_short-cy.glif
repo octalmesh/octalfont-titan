@@ -2,8 +2,8 @@
 <glyph name="Ushort-cy" format="2">
   <advance width="850"/>
   <unicode hex="040E"/>
-  <anchor x="425" y="880" name="top"/>
-  <anchor x="425" y="-40" name="bottom"/>
+  <anchor x="425" y="840" name="top"/>
+  <anchor x="425" y="0" name="bottom"/>
   <outline>
     <contour>
       <point x="635.0" y="700.0" type="line"/>

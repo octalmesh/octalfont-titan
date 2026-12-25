@@ -4,6 +4,6 @@
   <unicode hex="04F2"/>
   <outline>
     <component base="U-cy"/>
-    <component base="hungarumlautcomb" xOffset="425" yOffset="337"/>
+    <component base="hungarumlautcomb" xOffset="425" yOffset="297"/>
   </outline>
 </glyph>

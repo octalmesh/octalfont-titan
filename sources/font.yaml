@@ -1,7 +1,7 @@
 # Single source of truth for Octal Titan. Everything else in sources/ is generated:
 #   octalfont sources   ->  ufo/, OctalTitan.designspace, config.yaml
 family: Octal Titan
-version: "0.003"
+version: "0.004"
 copyright_year: 2025
 repository: https://github.com/octalmesh/octalfont-titan
 vendor_id: OCTM
@@ -14,7 +14,7 @@ description: Monospaced geometric display typeface built from straight strokes a
 # The npm package (@octalmesh/octal-titan) has its own SemVer version:
 # releases bump it from the commit types, separately from MAJOR.MINOR
 npm:
-  version: 0.1.2
+  version: 0.2.0
 
 masters:
   - style: Regular
@@ -87,6 +87,71 @@ assets:
     color: "#000000"
     antialias: false
     exclude: [.notdef, "*comb*", "*.loclCAT*"]
+
+  specimen:                  # sheets for the README and the article
+    format: specimen
+    out: article
+    align: left
+    padding: [ 0, 0.04 ]
+    line_height: 0.62
+    theme:
+      light: "#000"
+      dark: "#fff"
+    sheets:
+      name:
+        lines:
+          - "OCTALFONT"
+          - "TITAN"
+        align: center
+        padding: 0
+      latin:
+        - "ABCDEFGHIJKLM"
+        - "NOPQRSTUVWXYZ"
+        - "abcdefghijklm"
+        - "nopqrstuvwxyz"
+      latin-extended:
+        lines:
+          - "ÀÁÂÃĀĂÄÅĄÆĆĊČ"
+          - "ÇĎÐĐÈÉÊĒĖËĚĘĞ"
+          - "ĠĢĦÌÍÎĪİÏĮĶĹĽ"
+          - "ĻŁŃÑŇŅÒÓÔÕÖŐØ"
+          - "ŒŔŘŚŠȘŞẞŤȚÙÚÛ"
+          - "ŪÜŮŰŲẀẂŴẄỲÝŶŸ"
+          - "ŹŻŽÞ"
+          - "àáâãāăäåąæćċč"
+          - "çďðđèéêēėëěęğ"
+          - "ġģħìíîīİïįķĺľ"
+          - "ļłńñňņòóôõöőø"
+          - "œŕřśšșşßťțùúû"
+          - "ūüůűųẁẃŵẅỳýŷÿ"
+          - "źżžþ"
+        line_height: 1.0
+      cyrillic-ukrainian:
+        - "АБВГҐДЕЄЖЗИІЇ"
+        - "ЙКЛМНОПРСТУФХ"
+        - "ЦЧШЩЬЮЯ"
+        - "абвгґдеєжзиії"
+        - "йклмнопрстуфх"
+        - "цчшщьюя"
+      cyrillic-extended:
+        lines:
+          - "ӐҒҔҤЂЃӔӖЁҖӜҘӞ"
+          - "ЅӢӤӀЈҚҜҠЉҢЊӦҪ"
+          - "ЋЌҮҰӮӰӲЎҲҺҶҸӴ"
+          - "ЏЪЫЭӘӨ"
+          - "ӑғҕҥђѓӕӗёҗӝҙӟ"
+          - "ѕӣӥӏјқҝҡљңњӧҫ"
+          - "ћќүұӯӱӳўҳһҷҹӵ"
+          - "џъыэәө"
+        line_height: 0.85
+      figures-symbols:
+        - "0123456789"
+        - "!\"#$%&'()*+,-"
+        - "./:;<=>?@[\\]^"
+        - "_`{|}~¡¢£¥§¨©"
+        - "«®¯°´¶·¸»¿×÷˘"
+        - "˙˚˛˜˝–—‘’‚“”„"
+        - "•…‹›€№™−"
 
 # Extra gftools-builder options, merged over the generated defaults.
 build:

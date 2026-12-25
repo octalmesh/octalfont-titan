@@ -2,8 +2,8 @@
 <glyph name="hardsign-cy" format="2">
   <advance width="850"/>
   <unicode hex="044A"/>
-  <anchor x="425" y="600" name="top"/>
-  <anchor x="425" y="-40" name="bottom"/>
+  <anchor x="425" y="560" name="top"/>
+  <anchor x="425" y="0" name="bottom"/>
   <outline>
     <contour>
       <point x="625.959" y="420.0" type="line"/>

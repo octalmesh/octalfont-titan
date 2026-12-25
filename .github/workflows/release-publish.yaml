@@ -45,7 +45,7 @@ permissions:
 jobs:
   publish:
     name: "Publish"
-    uses: octalmesh/octalfont/.github/workflows/reusable-font-publish.yaml@v0.7.0
+    uses: octalmesh/octalfont/.github/workflows/reusable-font-publish.yaml@v0.8.1
     with:
       tag: ${{ inputs.tag || '' }}
       dry-run: ${{ inputs.dry_run || false }}

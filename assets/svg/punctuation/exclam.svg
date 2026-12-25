@@ -4,5 +4,5 @@
     svg * { fill: #000; }
     @media (prefers-color-scheme: dark) { svg * { fill: #fff; } }
   </style>
-  <path d="M600 0H400V700H600ZM400 800V1000H600V800Z"/>
+  <path d="M400 0V700H600V0ZM400 800V1000H600V800Z"/>
 </svg>
